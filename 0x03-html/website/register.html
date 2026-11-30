@@ -18,12 +18,33 @@
             <h2>REGISTER HERE</h2>
             <p>Please fill out the form below to register:</p>
         </main>
-        <form action="submit_registration.php" method="post">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+        <form action="/submit" method="post">
+            <label for="v-name">Username(A-Z,5-10 charc):</label>
+            <input type="text" id="v-name" name="name"  placeholder="Enter your username" pattern="[A-Za-z]{5,10}" required title="5 to 10 letters, no spaces, numbers or symbols"><br>
+            <label for="v-password">Password:</label>
+            <input type="password" id="v-password" name="password" minlength="8" required placeholder="Enter your password"><br>
+            <fieldset>
+             <legend>Preferred contact method</legend>
+             <label><input type="radio" name="contact" value="email"> Email</label>
+             <label><input type="radio" name="contact" value="phone"> Phone</label>
+            </fieldset>
+            <label for="v-email">Email:</label>
+            <input type="email" id="v-email" name="email" placeholder="Enter your email" required><br>
+            <label for="tel">Tel:</label>
+            <input type="tel" id="tel" name="phone" placeholder="Enter your Phone number" required><br><hr>
+            <label for="checkbox">Accept Our terms an conditions: </label>
+            <input type="checkbox" id="checkbox" name="box" value="checkbox" required><br><hr>
+            <label for="number">Number:</label>
+            <input type="number" id="number" name="number" min="1" max="100"><br><hr>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" min="2026-01-01"><br><hr>
             <input type="submit" value="Register">
+            
+        </form>
+        <form action="/search" method="get">
+          <label for="search">Search:</label>
+          <input type="text" id="search" name="q" placeholder="Search here">
+          <button type="submit">Search</button>
         </form>
         <footer>
             <p>Copyright: &copy; 2023 NILECHIP. All rights reserved.</p>
