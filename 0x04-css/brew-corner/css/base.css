@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+.site-header {
+    background-color: #38251d;
+    padding: 15px;
+}
+
+.site-nav {
+    text-align: center;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+}
+#welcome {
+    text-align: center;
+    color: #6f4028;
+    margin: 30px 0;
+}
+.menu-card {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #b58b65;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+/*1st p*/
+p {
+    color: gray;
+}
+/*over ride one*/
+.menu-card p {
+    color: #70452a;
+}
