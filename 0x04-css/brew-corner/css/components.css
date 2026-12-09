@@ -1,9 +1,11 @@
+
+/* Hero banner */
 .hero {
     height: 200px;
-    background-color: hsl(25, 45%, 30%);
+    background-color: var(--color-primary);
     background-image: linear-gradient(
-        rgba(0, 0, 0, 0.3),
-        rgba(0, 0, 0, 0.3)
+        var(--color-primary),
+        var(--color-primary)
     );
     background-size: cover;
     background-position: center;
@@ -11,34 +13,58 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
-}
-.menu-card {
-    background-color: #fff8ed;
-    border: 2px solid rgb(181, 139, 101);
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    color: var(--color-bg);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-md);
 }
 
-.menu-card h2 {
+.hero h2 {
     font-size: 1.5rem;
-    color: saddlebrown;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.5px;
 }
-.nav-link {
-    padding: 0.7em 1.2em;
+
+/* Cards */
+.card {
+    background-color: var(--color-bg);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    margin: var(--space-md) 0;
+    box-shadow: 0 4px 10px var(--color-accent);
 }
+
+.card__title {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.5px;
+}
+
+/* Featured card */
+.card--featured {
+    border-width: 3px;
+}
+
+/* Avatar */
 .avatar {
     width: 80px;
     height: 80px;
-    background-color: #b58b65;
+    background-color: var(--color-accent);
     border-radius: 50%;
-    margin-bottom: 15px;
+    margin-bottom: var(--space-sm);
 }
+
+/* Specials */
 .specials {
     height: 120px;
-    border: 2px solid #8b5e3c;
+    border: 2px solid var(--color-primary);
     overflow: auto;
-    padding: 10px;
-    margin-top: 20px;
-    background-color: #fff8ed;
+    padding: var(--space-sm);
+    margin-top: var(--space-md);
+    background-color: var(--color-bg);
+    border-radius: var(--radius-md);
 }
