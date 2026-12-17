@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/base.css" rel="stylesheet">
+    <title>DevMeet</title>
+</head>
+<body>
+    <form class="form" action="#" method="POST"> <!--I used '#' as a placeholder for action-->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="ticket">Ticket Type:</label>
+        <select id="ticket" name="ticket">
+            <option value="standard">Standard</option>
+            <option value="vip">VIP</option>
+        </select>
+
+        <button type="submit" class="button">Register</button>
+    </form>
+</body>
+</html>
