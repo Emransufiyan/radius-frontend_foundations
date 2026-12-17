@@ -1,0 +1,2 @@
+position relative makes the card the positioning reference so the badge's position; absolute is placed relative to the card rather than the page
+requred attributes the asterisk is only a visual indicator while required actually makes the browser enforce that the field must be filled in before form submission

@@ -1,0 +1,66 @@
+.page__header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--color-bg);
+}
+.card {
+    position: relative;
+}
+
+.card--featured {
+    border-color: var(--color-primary);
+}
+
+.card__badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.nav__link:hover {
+    color: var(--color-primary);
+}
+
+.nav__link:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+.button:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.button:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+.schedule tbody tr:nth-child(even) {
+    background-color: #222222;
+}
+
+.schedule tbody tr:first-child {
+    font-weight: bold;
+}
+
+.hero__title::before {
+    content: '"';
+}
+/* Required field indicator */
+.form__label--required::after {
+    content: " *";
+    color: red;
+}
+.form input:focus,
+.form select:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
