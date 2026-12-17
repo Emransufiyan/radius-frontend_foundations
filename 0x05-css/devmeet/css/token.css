@@ -1,0 +1,47 @@
+:root {
+    --color-primary: #00b3fff1;
+    --color-accent: rgb(0, 191, 255);
+    --color-text: hsl(0, 0%, 100%);
+    --color-bg: black;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 1em;
+    --radius-md: 10px;
+    }
+#schedule{
+    padding: 20px;
+    margin: 0 30px 30px 30px;
+    border: 1px solid var(--color-text);
+    border-radius: var(--radius-md);
+    line-height: 1.5;
+}
+#speakers{
+    padding: 20px;
+    margin: 0 30px 30px 30px;
+    font-family: Arial, sans-serif;
+    font-size: var(--space-md);
+    border: 1px solid var(--color-text);
+    border-radius: var(--radius-md);
+    line-height: 1.5;
+}
+.page__sidebar{
+    padding: 20px;
+    margin: 0 30px 30px 30px;
+    border: 1px solid var(--color-text);
+    border-radius: var(--radius-md);
+    line-height: 1.5;
+}
+.page__header{
+    padding: 20px;
+    margin: 0 30px 30px 30px;
+    border: 1px solid var(--color-text);
+    border-radius: var(--radius-md);
+    line-height: 1.5;
+}
+.page__footer{
+    padding: 20px;
+    margin: 0 30px 30px 30px;
+    border: 1px solid var(--color-text);
+    border-radius: var(--radius-md);
+    line-height: 1.5;
+}

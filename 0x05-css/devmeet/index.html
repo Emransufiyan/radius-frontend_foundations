@@ -3,7 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link href="css/token.css" rel="stylesheet">
     <link href="css/base.css" rel="stylesheet">
+    <link href="css/components.css" rel="stylesheet">
     <title>DevMeet</title>
 </head>
 <body>
@@ -16,6 +21,9 @@
             </nav>
         </header>
         <main class="page__main">
+            <section class="hero">
+                <h1 class="hero__title">Welcome to DevMeet</h1>
+            </section>
           <section id="about">
             <h2>About DevMeet</h2>
             <p>DevMeet is a conference for developers to learn, network, and share knowledge.</p>
@@ -24,28 +32,39 @@
 
           <section id="speakers">
             <h2>Speakers</h2>
+
             <article class="card">
              <h3 class="card__title">Speaker 1</h3>
+             <div class="card__avatar"></div>
              <p>Ai developer</p>
             </article>
+
             <article class="card">
              <h3 class="card__title">Speaker 2</h3>
+             <div class="card__avatar"></div>
              <p>Full-stack developer</p>
             </article>
+
             <article class="card">
              <h3 class="card__title">Speaker 3  </h3>
+             <div class="card__avatar"></div>
              <p>Frontend developer</p>
             </article>
+
             <article class="card">
              <h3 class="card__title">Speaker 4</h3>
+             <div class="card__avatar"></div>
              <p>Backend developer</p>
             </article>
+
            </section>
 
           <section id="schedule">
+
             <h2>Schedule</h2>
-            <table class="schedule">
-              <caption>Event Schedule</caption>
+            <div class="schedule-wrap">
+              <table class="schedule">
+                <caption>Event Schedule</caption>
               <thead>
                 <tr>
                     <th scope="col">Time</th>
@@ -78,17 +97,22 @@
                     <td>Closing Remarks</td>
                 </tr>
               </tbody>
-            </table>
+              </table>
+            </div>
           </section>
+
         </main>
+
         <aside class="page__sidebar">
             <h2>Register Now</h2>
             <p>Don't miss out on this opportunity to connect with fellow developers and learn from industry experts. Register today!</p>
             <a href="register.html" class="button">Register</a>
         </aside>
+
         <footer class="page__footer">
         <p>Copyright &copy; 2019 DevMeet. All rights reserved.</p>
         </footer>
+
     </div>
 </body>
 </html>
